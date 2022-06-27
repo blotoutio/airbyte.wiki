@@ -19,3 +19,5 @@ Source | Active Campaign ( custom ) | blotout/source-active-campaign-singer |
 Source | TikTok Marketing ( custom ) | airbyte/source-tiktok-marketing | 0.1.9 | No | Incremental/Full Refresh
 
 </div></b>
+
+For more details on ELT Mappings for supported source connectors, you can visit https://github.com/blotoutio/elt-source-mapping repository.
